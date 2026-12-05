@@ -1,0 +1,4 @@
+<Solution>
+	<Project Path="ShellyRpc/ShellyRpc.csproj" />
+	<Project Path="ShellyRpc.Tests/ShellyRpc.Tests.csproj" />
+</Solution>
