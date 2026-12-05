@@ -57,3 +57,6 @@ TestResult.xml
 nunit-*.xml
 
 .idea
+
+# Rider / ReSharper personal settings
+*.DotSettings.user
