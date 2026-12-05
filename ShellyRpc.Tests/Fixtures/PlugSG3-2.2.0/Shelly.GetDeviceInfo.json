@@ -1,0 +1,16 @@
+{
+  "name": null,
+  "id": "shellyplugsg3-112233445566",
+  "mac": "112233445566",
+  "slot": 1,
+  "model": "S3PL-00112EU",
+  "gen": 3,
+  "fw_id": "20261109-150344/2.2.0-g7968dca",
+  "ver": "2.2.0",
+  "app": "PlugSG3",
+  "auth_en": true,
+  "auth_domain": "shellyplugsg3-112233445566",
+  "matter": false,
+  "provision": "complete",
+  "enhanced_security": false
+}

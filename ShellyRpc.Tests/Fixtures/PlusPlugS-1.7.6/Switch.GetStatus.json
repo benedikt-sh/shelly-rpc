@@ -1,0 +1,21 @@
+{
+  "id": 0,
+  "source": "init",
+  "output": true,
+  "apower": 26.4,
+  "voltage": 236.1,
+  "current": 0.142,
+  "aenergy": {
+    "total": 236912.914,
+    "by_minute": [
+      452.774,
+      452.342,
+      453.206
+    ],
+    "minute_ts": 1796251560
+  },
+  "temperature": {
+    "tC": 32.9,
+    "tF": 91.2
+  }
+}
