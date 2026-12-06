@@ -1,5 +1,7 @@
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
+using ShellyRpc.Components.Sys;
+using ShellyRpc.Components.WiFi;
 
 namespace ShellyRpc;
 
@@ -9,4 +11,8 @@ internal sealed class ShellyDevice(HttpClient httpClient)
 	public IShellyClient Shelly { get; } = new ShellyClient(httpClient);
 
 	public ISwitchClient Switch { get; } = new SwitchClient(httpClient);
+
+	public ISysClient Sys { get; } = new SysClient(httpClient);
+
+	public IWiFiClient WiFi { get; } = new WiFiClient(httpClient);
 }

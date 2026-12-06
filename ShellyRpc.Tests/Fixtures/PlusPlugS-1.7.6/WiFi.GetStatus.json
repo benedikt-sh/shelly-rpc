@@ -1,0 +1,7 @@
+{
+  "sta_ip": "192.0.2.10",
+  "status": "got ip",
+  "ssid": "test-wifi",
+  "bssid": "aa:bb:cc:00:00:01",
+  "rssi": -63
+}

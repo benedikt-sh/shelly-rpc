@@ -1,0 +1,12 @@
+{
+  "sta_ip": "192.0.2.11",
+  "status": "got ip",
+  "ssid": "test-wifi",
+  "channel": 6,
+  "rssi": -54,
+  "bssid": "aa:bb:cc:00:00:01",
+  "sta_ip6": [
+    "fe80::1",
+    "2001:db8::1"
+  ]
+}

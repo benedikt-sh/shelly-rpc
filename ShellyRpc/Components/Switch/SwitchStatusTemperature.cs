@@ -8,9 +8,14 @@ namespace ShellyRpc.Components.Switch;
 public class SwitchStatusTemperature
 {
 	/// <summary>
-	///		Temperature in degrees Celsius. The device reports <c>null</c> if the temperature is out of the
-	///		measurement range.
+	///		Temperature in degrees Celsius, <c>null</c> if the temperature is out of the measurement range.
 	/// </summary>
 	[JsonPropertyName("tC")]
-	public double Celsius { get; set; }
+	public double? Celsius { get; set; }
+
+	/// <summary>
+	///		Temperature in degrees Fahrenheit, <c>null</c> if the temperature is out of the measurement range.
+	/// </summary>
+	[JsonPropertyName("tF")]
+	public double? Fahrenheit { get; set; }
 }
