@@ -64,6 +64,12 @@ public class DeviceInfo
 	public string App { get; set; } = string.Empty;
 
 	/// <summary>
+	///		Name of the device profile. Only reported by multi-profile devices.
+	/// </summary>
+	[JsonPropertyName("profile")]
+	public string? Profile { get; set; }
+
+	/// <summary>
 	///		<c>true</c> if authentication is enabled, <c>false</c> otherwise.
 	/// </summary>
 	[JsonPropertyName("auth_en")]
@@ -76,11 +82,36 @@ public class DeviceInfo
 	public string? AuthDomain { get; set; }
 
 	/// <summary>
+	///		<c>false</c> if the device is hidden from "Discovered devices". Only reported when <c>false</c>, so
+	///		<c>null</c> means the device is discoverable.
+	/// </summary>
+	[JsonPropertyName("discoverable")]
+	public bool? Discoverable { get; set; }
+
+	/// <summary>
 	///		Provisioning state of the device: <c>pending</c>, <c>confirmed</c>, <c>complete</c> or <c>locked</c>.
 	///		Available since firmware 1.7.5.
 	/// </summary>
 	[JsonPropertyName("provision")]
 	public string? Provision { get; set; }
+
+	/// <summary>
+	///		Cloud key of the device. Only reported when extra identifying information is requested.
+	/// </summary>
+	[JsonPropertyName("key")]
+	public string? Key { get; set; }
+
+	/// <summary>
+	///		Batch used to provision the device. Only reported when extra identifying information is requested.
+	/// </summary>
+	[JsonPropertyName("batch")]
+	public string? Batch { get; set; }
+
+	/// <summary>
+	///		Shelly internal flags. Only reported when extra identifying information is requested.
+	/// </summary>
+	[JsonPropertyName("fw_sbits")]
+	public string? FirmwareFlags { get; set; }
 
 	/// <summary>
 	///		Not part of the documented response. Only reported by some devices.
