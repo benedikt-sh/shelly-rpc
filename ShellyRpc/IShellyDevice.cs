@@ -5,13 +5,28 @@ using ShellyRpc.Components.WiFi;
 
 namespace ShellyRpc;
 
+/// <summary>
+///		A single Shelly Gen2+ device. Each property gives access to the RPC methods of one component.
+/// </summary>
 public interface IShellyDevice
 {
+	/// <summary>
+	///		Methods of the Shelly service, e.g. Shelly.GetDeviceInfo.
+	/// </summary>
 	IShellyClient Shelly { get; }
 
+	/// <summary>
+	///		Methods of the Switch component, e.g. Switch.GetStatus.
+	/// </summary>
 	ISwitchClient Switch { get; }
 
+	/// <summary>
+	///		Methods of the Sys component, e.g. Sys.GetStatus.
+	/// </summary>
 	ISysClient Sys { get; }
 
+	/// <summary>
+	///		Methods of the WiFi component, e.g. WiFi.GetStatus.
+	/// </summary>
 	IWiFiClient WiFi { get; }
 }
