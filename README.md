@@ -49,3 +49,5 @@ SwitchStatus status = await plug.Switch.GetSwitchStatusAsync();
 - `Shelly.GetDeviceInfo`
 - `Switch.GetStatus`
 - `Switch.GetConfig`
+- `Sys.GetStatus`
+- `WiFi.GetStatus`

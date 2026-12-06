@@ -1,0 +1,30 @@
+{
+  "mac": "112233445566",
+  "restart_required": false,
+  "time": "21:24",
+  "unixtime": 1796588665,
+  "last_sync_ts": 1796588097,
+  "uptime": 578,
+  "ram_size": 272204,
+  "ram_free": 142132,
+  "ram_min_free": 117640,
+  "fs_size": 917504,
+  "fs_free": 421888,
+  "cfg_rev": 20,
+  "kvs_rev": 0,
+  "schedule_rev": 0,
+  "webhook_rev": 0,
+  "btrelay_rev": 0,
+  "bthc_rev": 0,
+  "available_updates": {
+    "beta": {
+      "version": "2.2.2-beta1"
+    }
+  },
+  "reset_reason": 1,
+  "backup": {},
+  "default_config": {
+    "exists": false
+  },
+  "utc_offset": 3600
+}

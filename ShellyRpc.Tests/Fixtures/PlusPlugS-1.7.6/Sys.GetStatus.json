@@ -1,0 +1,21 @@
+{
+  "mac": "AABBCCDDEEFF",
+  "restart_required": false,
+  "time": "21:24",
+  "unixtime": 1796588665,
+  "last_sync_ts": 1796587749,
+  "uptime": 595443,
+  "ram_size": 250544,
+  "ram_free": 133236,
+  "ram_min_free": 117360,
+  "fs_size": 393216,
+  "fs_free": 114688,
+  "cfg_rev": 27,
+  "kvs_rev": 4,
+  "schedule_rev": 18,
+  "webhook_rev": 0,
+  "btrelay_rev": 0,
+  "available_updates": {},
+  "reset_reason": 3,
+  "utc_offset": 3600
+}
