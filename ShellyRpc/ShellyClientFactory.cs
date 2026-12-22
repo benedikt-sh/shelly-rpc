@@ -59,7 +59,9 @@ public sealed class ShellyClientFactory
 
 		HttpClient httpClient = _createHttpClient();
 		httpClient.BaseAddress = baseAddress;
-		httpClient.Timeout     = Timeout.InfiniteTimeSpan;
+
+		// RpcHttpClient applies the timeout per request, longer ones would be cut off by the default of 100 seconds.
+		httpClient.Timeout = Timeout.InfiniteTimeSpan;
 
 		return new ShellyDevice(
 			new RpcHttpClient(httpClient, deviceConfiguration.RequestTimeout ?? _defaultRequestTimeout)
