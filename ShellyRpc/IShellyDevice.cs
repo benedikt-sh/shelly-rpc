@@ -3,6 +3,7 @@ using ShellyRpc.Components.Cloud;
 using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.PlugsUi;
+using ShellyRpc.Components.Script;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
@@ -65,4 +66,9 @@ public interface IShellyDevice
 	///		Methods of the PLUGS_UI component, e.g. PLUGS_UI.GetStatus.
 	/// </summary>
 	IPlugsUiClient PlugsUi { get; }
+
+	/// <summary>
+	///		Methods of the Script component, e.g. Script.GetStatus.
+	/// </summary>
+	IScriptClient Script { get; }
 }

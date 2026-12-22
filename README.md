@@ -116,3 +116,14 @@ SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
 - `PLUGS_UI.GetStatus`
 - `PLUGS_UI.GetConfig`
 - `PLUGS_UI.SetConfig`
+- `Script.GetStatus`
+- `Script.GetConfig`
+- `Script.SetConfig`
+- `Script.List`
+- `Script.Create`
+- `Script.Delete`
+- `Script.Start`
+- `Script.Stop`
+- `Script.PutCode`
+- `Script.GetCode`
+- `Script.Eval`

@@ -5,6 +5,7 @@ using ShellyRpc.Components.Cloud;
 using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.PlugsUi;
+using ShellyRpc.Components.Script;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
@@ -142,4 +143,21 @@ namespace ShellyRpc;
 [JsonSerializable(typeof(PlugsUiConfigControlsUpdate))]
 [JsonSerializable(typeof(PlugsUiConfigSwitchControlUpdate))]
 [JsonSerializable(typeof(PlugsUiSetConfigParameters))]
+[JsonSerializable(typeof(ScriptStatus))]
+[JsonSerializable(typeof(ScriptConfig))]
+[JsonSerializable(typeof(ScriptConfigUpdate))]
+[JsonSerializable(typeof(ScriptList))]
+[JsonSerializable(typeof(ScriptInfo))]
+[JsonSerializable(typeof(ScriptCreateResult))]
+[JsonSerializable(typeof(ScriptStateChangeResult))]
+[JsonSerializable(typeof(ScriptPutCodeResult))]
+[JsonSerializable(typeof(ScriptCode))]
+[JsonSerializable(typeof(ScriptEvalResult))]
+[JsonSerializable(typeof(ScriptSetConfigParameters))]
+[JsonSerializable(typeof(ScriptCreateParameters))]
+[JsonSerializable(typeof(ScriptDeleteParameters))]
+[JsonSerializable(typeof(ScriptStartParameters))]
+[JsonSerializable(typeof(ScriptStopParameters))]
+[JsonSerializable(typeof(ScriptPutCodeParameters))]
+[JsonSerializable(typeof(ScriptEvalParameters))]
 internal partial class ShellyRpcJsonSerializerContext : JsonSerializerContext;
