@@ -2,6 +2,7 @@ using System.Text.Json.Serialization;
 using ShellyRpc.Components;
 using ShellyRpc.Components.Ble;
 using ShellyRpc.Components.Cloud;
+using ShellyRpc.Components.Kvs;
 using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.PlugsUi;
@@ -160,4 +161,13 @@ namespace ShellyRpc;
 [JsonSerializable(typeof(ScriptStopParameters))]
 [JsonSerializable(typeof(ScriptPutCodeParameters))]
 [JsonSerializable(typeof(ScriptEvalParameters))]
+[JsonSerializable(typeof(KvsGetResult))]
+[JsonSerializable(typeof(KvsItems))]
+[JsonSerializable(typeof(KvsItem))]
+[JsonSerializable(typeof(KvsKeys))]
+[JsonSerializable(typeof(KvsKey))]
+[JsonSerializable(typeof(KvsSetResult))]
+[JsonSerializable(typeof(KvsDeleteResult))]
+[JsonSerializable(typeof(KvsSetParameters))]
+[JsonSerializable(typeof(KvsDeleteParameters))]
 internal partial class ShellyRpcJsonSerializerContext : JsonSerializerContext;

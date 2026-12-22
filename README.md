@@ -127,3 +127,8 @@ SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
 - `Script.PutCode`
 - `Script.GetCode`
 - `Script.Eval`
+- `KVS.Get`
+- `KVS.GetMany`
+- `KVS.List`
+- `KVS.Set`
+- `KVS.Delete`
