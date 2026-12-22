@@ -1,0 +1,19 @@
+{
+  "ts": 1732804839,
+  "offset": 0,
+  "count": 1,
+  "total": 1,
+  "devices": [
+    {
+      "5c:c7:c1:f0:db:60": {
+        "name": null,
+        "model": 0,
+        "sdata": {
+          "fcd2": "RAAVAWQ6AQ=="
+        },
+        "mdata": {},
+        "last_seen": 1732804835
+      }
+    }
+  ]
+}

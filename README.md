@@ -97,3 +97,14 @@ SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
 - `Ws.GetStatus`
 - `Ws.GetConfig`
 - `Ws.SetConfig`
+- `BLE.GetStatus`
+- `BLE.GetConfig`
+- `BLE.SetConfig`
+- `BLE.CloudRelay.List`
+- `BLE.CloudRelay.ListInfos`
+- `BLE.StartPairing`
+- `BLE.StopPairing`
+- `BLE.ListPairedDevices`
+- `BLE.DeletePairedDevice`
+- `BLE.AdvertiseOnce`
+- `BLE.SendBTHomeCommand`

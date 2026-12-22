@@ -1,3 +1,4 @@
+using ShellyRpc.Components.Ble;
 using ShellyRpc.Components.Cloud;
 using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.Shelly;
@@ -24,4 +25,6 @@ internal sealed class ShellyDevice(RpcHttpClient httpClient)
 	public IMqttClient Mqtt { get; } = new MqttClient(httpClient);
 
 	public IWsClient Ws { get; } = new WsClient(httpClient);
+
+	public IBleClient Ble { get; } = new BleClient(httpClient);
 }
