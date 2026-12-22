@@ -4,6 +4,7 @@ using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
 using ShellyRpc.Components.WiFi;
+using ShellyRpc.Components.Ws;
 
 namespace ShellyRpc;
 
@@ -41,4 +42,9 @@ public interface IShellyDevice
 	///		Methods of the MQTT component, e.g. MQTT.GetStatus.
 	/// </summary>
 	IMqttClient Mqtt { get; }
+
+	/// <summary>
+	///		Methods of the Ws component, e.g. Ws.GetStatus.
+	/// </summary>
+	IWsClient Ws { get; }
 }

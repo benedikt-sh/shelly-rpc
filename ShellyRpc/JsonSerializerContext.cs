@@ -6,6 +6,7 @@ using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
 using ShellyRpc.Components.WiFi;
+using ShellyRpc.Components.Ws;
 
 namespace ShellyRpc;
 
@@ -92,4 +93,8 @@ namespace ShellyRpc;
 [JsonSerializable(typeof(MqttConfig))]
 [JsonSerializable(typeof(MqttConfigUpdate))]
 [JsonSerializable(typeof(MqttSetConfigParameters))]
+[JsonSerializable(typeof(WsStatus))]
+[JsonSerializable(typeof(WsConfig))]
+[JsonSerializable(typeof(WsConfigUpdate))]
+[JsonSerializable(typeof(WsSetConfigParameters))]
 internal partial class ShellyRpcJsonSerializerContext : JsonSerializerContext;
