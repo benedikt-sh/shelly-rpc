@@ -5,7 +5,7 @@ namespace ShellyRpc.Components.Http;
 internal sealed class HttpRequestParameters
 {
 	[JsonPropertyName("method")]
-	public string Method { get; set; } = string.Empty;
+	public HttpRequestMethod Method { get; set; }
 
 	[JsonPropertyName("url")]
 	public string Url { get; set; } = string.Empty;

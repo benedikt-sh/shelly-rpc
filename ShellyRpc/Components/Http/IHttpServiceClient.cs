@@ -7,7 +7,7 @@ public interface IHttpServiceClient
 	///
 	///		Lets the device send a GET request.
 	///
-	///		Official API Documentation: httpget
+	///		Official API Documentation: https://shelly-api-docs.shelly.cloud/gen2/ComponentsAndServices/HTTP#httpget
 	/// </summary>
 	/// <param name="url">The url of the request.</param>
 	/// <param name="timeout">The seconds after which the device aborts the request. Optional</param>
@@ -28,7 +28,7 @@ public interface IHttpServiceClient
 	///
 	///		Lets the device send a POST request.
 	///
-	///		Official API Documentation: httppost
+	///		Official API Documentation: https://shelly-api-docs.shelly.cloud/gen2/ComponentsAndServices/HTTP#httppost
 	/// </summary>
 	/// <param name="url">The url of the request.</param>
 	/// <param name="body">The body of the request. Optional</param>
@@ -55,9 +55,9 @@ public interface IHttpServiceClient
 	///
 	///		Lets the device send a request with any of the supported methods.
 	///
-	///		Official API Documentation: httprequest
+	///		Official API Documentation: https://shelly-api-docs.shelly.cloud/gen2/ComponentsAndServices/HTTP#httprequest
 	/// </summary>
-	/// <param name="method">The method of the request: <c>GET</c>, <c>POST</c>, <c>PUT</c>, <c>HEAD</c> or <c>DELETE</c>.</param>
+	/// <param name="method">The method of the request.</param>
 	/// <param name="url">The url of the request.</param>
 	/// <param name="body">The body of the request. Optional</param>
 	/// <param name="binaryBody">The binary body of the request, cannot be combined with <paramref name="body"/>. Optional</param>
@@ -68,7 +68,7 @@ public interface IHttpServiceClient
 	/// <param name="cancellationToken">The <see cref="CancellationToken"/> encoded token to notify if the operation should be canceled.</param>
 	/// <returns>The <see cref="HttpResult"/> encoded response received by the device.</returns>
 	Task<HttpResult> RequestAsync(
-		string method,
+		HttpRequestMethod method,
 		string url,
 		string? body = null,
 		byte[]? binaryBody = null,

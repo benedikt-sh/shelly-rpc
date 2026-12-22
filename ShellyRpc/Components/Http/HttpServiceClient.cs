@@ -83,7 +83,7 @@ internal sealed class HttpServiceClient(RpcHttpClient httpClient)
 
 	/// <inheritdoc />
 	public async Task<HttpResult> RequestAsync(
-		string method,
+		HttpRequestMethod method,
 		string url,
 		string? body = null,
 		byte[]? binaryBody = null,

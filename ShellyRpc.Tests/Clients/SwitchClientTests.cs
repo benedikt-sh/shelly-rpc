@@ -119,7 +119,13 @@ public class SwitchClientTests
 			.Create()
 			.Switch
 			.ResetSwitchCountersAsync(
-				["aenergy", "on_time"],
+				[
+					SwitchCounterType.ActiveEnergy,
+					SwitchCounterType.ReturnedActiveEnergy,
+					SwitchCounterType.OnTime,
+					SwitchCounterType.SwitchOn,
+					SwitchCounterType.OnAboveThreshold,
+				],
 				cancellationToken: TestContext.Current.CancellationToken
 			);
 
@@ -129,6 +135,6 @@ public class SwitchClientTests
 		Assert.Equal(15, result.SwitchOn?.Total);
 		Assert.Equal(1500, result.OnAboveThreshold?.Total);
 		Assert.Equal("POST /rpc/Switch.ResetCounters", stub.Request);
-		Assert.Equal("""{"type":["aenergy","on_time"],"id":0}""", stub.Body);
+		Assert.Equal("""{"type":["aenergy","ret_aenergy","on_time","switch_on","on_above_thr"],"id":0}""", stub.Body);
 	}
 }
