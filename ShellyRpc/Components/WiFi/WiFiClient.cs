@@ -2,7 +2,7 @@ using System.Text.Json;
 
 namespace ShellyRpc.Components.WiFi;
 
-internal sealed class WiFiClient(HttpClient httpClient)
+internal sealed class WiFiClient(RpcHttpClient httpClient)
 	: IWiFiClient
 {
 	private const string GetWiFiStatusRoute = "/rpc/WiFi.GetStatus";

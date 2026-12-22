@@ -9,11 +9,24 @@ internal static class Fixture
 
 	public const string PlugSG3 = "PlugSG3-2.2.0";
 
+	/// <summary>
+	///		Example responses of the official API documentation.
+	/// </summary>
+	public const string Documentation = "Documentation";
+
+	public static string Read(string device, string method)
+	{
+		return File.ReadAllText(GetPath(device, method));
+	}
+
 	public static T Deserialize<T>(string device, string method, JsonTypeInfo<T> typeInfo)
 	{
-		string path = Path.Combine(AppContext.BaseDirectory, "Fixtures", device, $"{method}.json");
+		return JsonSerializer.Deserialize(Read(device, method), typeInfo)
+			?? throw new InvalidOperationException($"Fixture {GetPath(device, method)} deserialized to null");
+	}
 
-		return JsonSerializer.Deserialize(File.ReadAllText(path), typeInfo)
-			?? throw new InvalidOperationException($"Fixture {path} deserialized to null");
+	private static string GetPath(string device, string method)
+	{
+		return Path.Combine(AppContext.BaseDirectory, "Fixtures", device, $"{method}.json");
 	}
 }

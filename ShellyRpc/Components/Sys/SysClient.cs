@@ -2,7 +2,7 @@ using System.Text.Json;
 
 namespace ShellyRpc.Components.Sys;
 
-internal sealed class SysClient(HttpClient httpClient)
+internal sealed class SysClient(RpcHttpClient httpClient)
 	: ISysClient
 {
 	private const string GetSysStatusRoute = "/rpc/Sys.GetStatus";

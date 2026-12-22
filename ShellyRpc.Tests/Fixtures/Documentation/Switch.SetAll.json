@@ -1,0 +1,11 @@
+{
+  "results": [
+    null,
+    {
+      "code": -109,
+      "message": "Precondition failed: Overvoltage condition present!"
+    },
+    null,
+    null
+  ]
+}
