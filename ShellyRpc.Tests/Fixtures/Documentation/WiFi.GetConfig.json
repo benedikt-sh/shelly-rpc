@@ -1,0 +1,34 @@
+{
+  "ap": {
+    "ssid": "ShellyPlus2PM-A8032AB636EC",
+    "is_open": true,
+    "enable": true,
+    "range_extender": {
+      "enable": false
+    }
+  },
+  "sta": {
+    "ssid": "Allterco WiFi",
+    "is_open": false,
+    "enable": true,
+    "ipv4mode": "dhcp",
+    "ip": null,
+    "netmask": null,
+    "gw": null,
+    "nameserver": null
+  },
+  "sta1": {
+    "ssid": null,
+    "is_open": true,
+    "enable": false,
+    "ipv4mode": "dhcp",
+    "ip": null,
+    "netmask": null,
+    "gw": null,
+    "nameserver": null
+  },
+  "roam": {
+    "rssi_thr": -80,
+    "interval": 60
+  }
+}
