@@ -186,7 +186,7 @@ internal sealed class SwitchClient(RpcHttpClient httpClient)
 
 	/// <inheritdoc />
 	public async Task<SwitchResetCountersResult> ResetSwitchCountersAsync(
-		string[]? types = null,
+		SwitchCounterType[]? types = null,
 		int switchComponentInstanceId = 0,
 		CancellationToken cancellationToken = default
 	)

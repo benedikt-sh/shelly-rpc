@@ -103,12 +103,12 @@ public interface ISwitchClient
 	///
 	///		Official API Documentation: https://shelly-api-docs.shelly.cloud/gen2/ComponentsAndServices/Switch#switchresetcounters
 	/// </summary>
-	/// <param name="types">The counters to reset: <c>aenergy</c>, <c>ret_aenergy</c>, <c>on_time</c>, <c>switch_on</c> or <c>on_above_thr</c>. Resets all counters if not specified. Optional</param>
+	/// <param name="types">The counters to reset. Resets all counters if not specified. Optional</param>
 	/// <param name="switchComponentInstanceId">The id of the Switch component instance.</param>
 	/// <param name="cancellationToken">The <see cref="CancellationToken"/> encoded token to notify if the operation should be canceled.</param>
 	/// <returns>The <see cref="SwitchResetCountersResult"/> encoded values of the counters before the reset.</returns>
 	Task<SwitchResetCountersResult> ResetSwitchCountersAsync(
-		string[]? types = null,
+		SwitchCounterType[]? types = null,
 		int switchComponentInstanceId = 0,
 		CancellationToken cancellationToken = default
 	);

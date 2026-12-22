@@ -6,7 +6,7 @@ internal sealed class SwitchResetCountersParameters
 {
 	[JsonPropertyName("type")]
 	[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
-	public string[]? Types { get; set; }
+	public SwitchCounterType[]? Types { get; set; }
 
 	[JsonPropertyName("id")]
 	public int Id { get; set; }

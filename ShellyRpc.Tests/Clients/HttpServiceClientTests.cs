@@ -69,7 +69,7 @@ public class HttpServiceClientTests
 		return RpcAssert.SendsAsync(
 			(device, cancellationToken) =>
 				device.Http.RequestAsync(
-					"PUT",
+					HttpRequestMethod.Put,
 					"http://192.168.1.11",
 					"{}",
 					headers: new Dictionary<string, string>
@@ -80,6 +80,22 @@ public class HttpServiceClientTests
 				),
 			"POST /rpc/HTTP.Request",
 			"""{"method":"PUT","url":"http://192.168.1.11","body":"{}","headers":{"X-Test":"1"}}"""
+		);
+	}
+
+	[Theory]
+	[InlineData(HttpRequestMethod.Get, "GET")]
+	[InlineData(HttpRequestMethod.Post, "POST")]
+	[InlineData(HttpRequestMethod.Put, "PUT")]
+	[InlineData(HttpRequestMethod.Head, "HEAD")]
+	[InlineData(HttpRequestMethod.Delete, "DELETE")]
+	public Task RequestAsync_SendsMethod(HttpRequestMethod method, string expected)
+	{
+		return RpcAssert.SendsAsync(
+			(device, cancellationToken) =>
+				device.Http.RequestAsync(method, "http://192.168.1.11", cancellationToken: cancellationToken),
+			"POST /rpc/HTTP.Request",
+			$$"""{"method":"{{expected}}","url":"http://192.168.1.11"}"""
 		);
 	}
 }
