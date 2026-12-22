@@ -91,3 +91,6 @@ SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
 - `Cloud.GetStatus`
 - `Cloud.GetConfig`
 - `Cloud.SetConfig`
+- `MQTT.GetStatus`
+- `MQTT.GetConfig`
+- `MQTT.SetConfig`
