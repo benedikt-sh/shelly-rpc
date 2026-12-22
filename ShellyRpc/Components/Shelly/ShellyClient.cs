@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Text.Json.Serialization.Metadata;
 
 namespace ShellyRpc.Components.Shelly;
 
@@ -191,7 +192,7 @@ internal sealed class ShellyClient(RpcHttpClient httpClient)
 
 	/// <inheritdoc />
 	public async Task UpdateFirmwareAsync(
-		string? stage = null,
+		FirmwareStage? stage = null,
 		string? url = null,
 		CancellationToken cancellationToken = default
 	)
@@ -450,7 +451,7 @@ internal sealed class ShellyClient(RpcHttpClient httpClient)
 	/// <inheritdoc />
 	public async Task<DeviceComponents> GetComponentsAsync(
 		int offset = 0,
-		string[]? include = null,
+		DeviceComponentInclude[]? include = null,
 		string[]? keys = null,
 		bool dynamicOnly = false,
 		CancellationToken cancellationToken = default
@@ -460,8 +461,18 @@ internal sealed class ShellyClient(RpcHttpClient httpClient)
 			.GetAsync(
 				GetComponentsRoute
 					.Replace("{0}", offset.ToString())
-					.Replace("{1}", ToQueryParameter("include", include))
-					.Replace("{2}", ToQueryParameter("keys", keys))
+					.Replace(
+						"{1}",
+						ToQueryParameter(
+							"include",
+							include,
+							ShellyRpcJsonSerializerContext.Default.DeviceComponentIncludeArray
+						)
+					)
+					.Replace(
+						"{2}",
+						ToQueryParameter("keys", keys, ShellyRpcJsonSerializerContext.Default.StringArray)
+					)
 					.Replace("{3}", dynamicOnly ? "true" : "false"),
 				cancellationToken
 			);
@@ -475,10 +486,14 @@ internal sealed class ShellyClient(RpcHttpClient httpClient)
 			?? throw new DeserializationException(GetComponentsRoute);
 	}
 
-	private static string ToQueryParameter(string name, string[]? values)
+	private static string ToQueryParameter<TValue>(
+		string name,
+		TValue[]? values,
+		JsonTypeInfo<TValue[]> valuesTypeInfo
+	)
 	{
 		return values == null
 			? string.Empty
-			: $"&{name}={RpcHttpClient.ToQueryValue(values, ShellyRpcJsonSerializerContext.Default.StringArray)}";
+			: $"&{name}={RpcHttpClient.ToQueryValue(values, valuesTypeInfo)}";
 	}
 }

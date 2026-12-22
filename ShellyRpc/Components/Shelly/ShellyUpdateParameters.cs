@@ -6,7 +6,7 @@ internal sealed class ShellyUpdateParameters
 {
 	[JsonPropertyName("stage")]
 	[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
-	public string? Stage { get; set; }
+	public FirmwareStage? Stage { get; set; }
 
 	[JsonPropertyName("url")]
 	[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

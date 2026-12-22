@@ -68,14 +68,16 @@ public class ShellyClientTests
 		);
 	}
 
-	[Fact]
-	public Task UpdateFirmwareAsync_SendsStage()
+	[Theory]
+	[InlineData(FirmwareStage.Stable, "stable")]
+	[InlineData(FirmwareStage.Beta, "beta")]
+	public Task UpdateFirmwareAsync_SendsStage(FirmwareStage stage, string expected)
 	{
 		return RpcAssert.SendsAsync(
 			(device, cancellationToken) =>
-				device.Shelly.UpdateFirmwareAsync("beta", cancellationToken: cancellationToken),
+				device.Shelly.UpdateFirmwareAsync(stage, cancellationToken: cancellationToken),
 			"POST /rpc/Shelly.Update",
-			"""{"stage":"beta"}"""
+			$$"""{"stage":"{{expected}}"}"""
 		);
 	}
 
@@ -232,7 +234,7 @@ public class ShellyClientTests
 			(device, cancellationToken) =>
 				device.Shelly.GetComponentsAsync(
 					2,
-					["status", "config"],
+					[DeviceComponentInclude.Status, DeviceComponentInclude.Config],
 					["switch:0"],
 					true,
 					cancellationToken

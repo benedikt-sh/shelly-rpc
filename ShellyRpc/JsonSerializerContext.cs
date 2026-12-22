@@ -50,6 +50,7 @@ namespace ShellyRpc;
 [JsonSerializable(typeof(DevicePutServerFileResult))]
 [JsonSerializable(typeof(DeviceComponents))]
 [JsonSerializable(typeof(DeviceComponent))]
+[JsonSerializable(typeof(DeviceComponentInclude[]))]
 [JsonSerializable(typeof(ShellyUpdateParameters))]
 [JsonSerializable(typeof(ShellyRebootParameters))]
 [JsonSerializable(typeof(ShellySetAuthParameters))]

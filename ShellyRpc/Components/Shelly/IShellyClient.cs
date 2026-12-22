@@ -88,11 +88,11 @@ public interface IShellyClient
 	///
 	///		Official API Documentation: https://shelly-api-docs.shelly.cloud/gen2/ComponentsAndServices/Shelly#shellyupdate
 	/// </summary>
-	/// <param name="stage">The type of the new version: <c>stable</c> or <c>beta</c>. Defaults to <c>stable</c>. Optional</param>
+	/// <param name="stage">The type of the new version. Defaults to <see cref="FirmwareStage.Stable"/>. Optional</param>
 	/// <param name="url">The url of the firmware. Optional</param>
 	/// <param name="cancellationToken">The <see cref="CancellationToken"/> encoded token to notify if the operation should be canceled.</param>
 	Task UpdateFirmwareAsync(
-		string? stage = null,
+		FirmwareStage? stage = null,
 		string? url = null,
 		CancellationToken cancellationToken = default
 	);
@@ -256,14 +256,14 @@ public interface IShellyClient
 	///		Official API Documentation: https://shelly-api-docs.shelly.cloud/gen2/ComponentsAndServices/Shelly#shellygetcomponents
 	/// </summary>
 	/// <param name="offset">The index of the first component to return.</param>
-	/// <param name="include">The information to return for each component: <c>status</c>, <c>config</c> or both. Defaults to only the keys. Optional</param>
+	/// <param name="include">The information to return for each component. Defaults to only the keys. Optional</param>
 	/// <param name="keys">The keys of the components to return, for example <c>switch:0</c>. Defaults to all components. Optional</param>
 	/// <param name="dynamicOnly"><c>true</c> to return only dynamic components, <c>false</c> otherwise.</param>
 	/// <param name="cancellationToken">The <see cref="CancellationToken"/> encoded token to notify if the operation should be canceled.</param>
 	/// <returns>The <see cref="DeviceComponents"/> encoded components of the device.</returns>
 	Task<DeviceComponents> GetComponentsAsync(
 		int offset = 0,
-		string[]? include = null,
+		DeviceComponentInclude[]? include = null,
 		string[]? keys = null,
 		bool dynamicOnly = false,
 		CancellationToken cancellationToken = default
