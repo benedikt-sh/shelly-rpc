@@ -108,3 +108,8 @@ SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
 - `BLE.DeletePairedDevice`
 - `BLE.AdvertiseOnce`
 - `BLE.SendBTHomeCommand`
+- `Matter.GetStatus`
+- `Matter.GetConfig`
+- `Matter.SetConfig`
+- `Matter.GetSetupCode`
+- `Matter.FactoryReset`

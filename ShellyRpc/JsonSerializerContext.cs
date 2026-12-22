@@ -2,6 +2,7 @@ using System.Text.Json.Serialization;
 using ShellyRpc.Components;
 using ShellyRpc.Components.Ble;
 using ShellyRpc.Components.Cloud;
+using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
@@ -115,4 +116,9 @@ namespace ShellyRpc;
 [JsonSerializable(typeof(BleAdvertiseOnceParameters))]
 [JsonSerializable(typeof(BleSendBtHomeCommandParameters))]
 [JsonSerializable(typeof(BlePairedDevice[]))]
+[JsonSerializable(typeof(MatterStatus))]
+[JsonSerializable(typeof(MatterConfig))]
+[JsonSerializable(typeof(MatterConfigUpdate))]
+[JsonSerializable(typeof(MatterSetupCode))]
+[JsonSerializable(typeof(MatterSetConfigParameters))]
 internal partial class ShellyRpcJsonSerializerContext : JsonSerializerContext;

@@ -1,5 +1,6 @@
 using ShellyRpc.Components.Ble;
 using ShellyRpc.Components.Cloud;
+using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
@@ -53,4 +54,9 @@ public interface IShellyDevice
 	///		Methods of the BLE component, e.g. BLE.GetStatus.
 	/// </summary>
 	IBleClient Ble { get; }
+
+	/// <summary>
+	///		Methods of the Matter component, e.g. Matter.GetStatus.
+	/// </summary>
+	IMatterClient Matter { get; }
 }
