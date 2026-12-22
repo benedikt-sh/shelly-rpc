@@ -2,6 +2,7 @@ using System.Text.Json.Serialization;
 using ShellyRpc.Components;
 using ShellyRpc.Components.Ble;
 using ShellyRpc.Components.Cloud;
+using ShellyRpc.Components.Http;
 using ShellyRpc.Components.Kvs;
 using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
@@ -192,4 +193,8 @@ namespace ShellyRpc;
 [JsonSerializable(typeof(WebhookCreateParameters))]
 [JsonSerializable(typeof(WebhookUpdateParameters))]
 [JsonSerializable(typeof(WebhookDeleteParameters))]
+[JsonSerializable(typeof(HttpResult))]
+[JsonSerializable(typeof(HttpGetParameters))]
+[JsonSerializable(typeof(HttpPostParameters))]
+[JsonSerializable(typeof(HttpRequestParameters))]
 internal partial class ShellyRpcJsonSerializerContext : JsonSerializerContext;

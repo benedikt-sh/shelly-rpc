@@ -1,5 +1,6 @@
 using ShellyRpc.Components.Ble;
 using ShellyRpc.Components.Cloud;
+using ShellyRpc.Components.Http;
 using ShellyRpc.Components.Kvs;
 using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
@@ -89,4 +90,9 @@ public interface IShellyDevice
 	///		Methods of the Webhook service, e.g. Webhook.List.
 	/// </summary>
 	IWebhookClient Webhook { get; }
+
+	/// <summary>
+	///		Methods of the HTTP service, e.g. HTTP.GET.
+	/// </summary>
+	IHttpServiceClient Http { get; }
 }
