@@ -1,0 +1,17 @@
+{
+  "aenergy": {
+    "total": 11.679
+  },
+  "ret_aenergy": {
+    "total": 5.817
+  },
+  "on_time": {
+    "total": 2100
+  },
+  "switch_on": {
+    "total": 15
+  },
+  "on_above_thr": {
+    "total": 1500
+  }
+}

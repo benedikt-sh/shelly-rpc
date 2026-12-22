@@ -44,10 +44,30 @@ SwitchStatus status = await plug.Switch.GetSwitchStatusAsync();
 
 `Username` defaults to `admin`. `RequestTimeout` defaults to one second.
 
+### Changing the configuration
+
+Only the fields that are set are sent to the device. `null` resets a field:
+
+```csharp
+SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
+	new SwitchConfigUpdate
+	{
+		AutoOff      = true,
+		AutoOffDelay = 300,
+		PowerLimit   = null,
+	}
+);
+```
+
 ## Supported methods
 
 - `Shelly.GetDeviceInfo`
 - `Switch.GetStatus`
 - `Switch.GetConfig`
+- `Switch.SetConfig`
+- `Switch.Set`
+- `Switch.Toggle`
+- `Switch.SetAll`
+- `Switch.ResetCounters`
 - `Sys.GetStatus`
 - `WiFi.GetStatus`
