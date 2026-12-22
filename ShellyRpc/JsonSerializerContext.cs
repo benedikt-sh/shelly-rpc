@@ -4,6 +4,7 @@ using ShellyRpc.Components.Ble;
 using ShellyRpc.Components.Cloud;
 using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
+using ShellyRpc.Components.PlugsUi;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
@@ -121,4 +122,24 @@ namespace ShellyRpc;
 [JsonSerializable(typeof(MatterConfigUpdate))]
 [JsonSerializable(typeof(MatterSetupCode))]
 [JsonSerializable(typeof(MatterSetConfigParameters))]
+[JsonSerializable(typeof(PlugsUiStatus))]
+[JsonSerializable(typeof(PlugsUiConfig))]
+[JsonSerializable(typeof(PlugsUiConfigLeds))]
+[JsonSerializable(typeof(PlugsUiConfigColors))]
+[JsonSerializable(typeof(PlugsUiConfigSwitchColors))]
+[JsonSerializable(typeof(PlugsUiConfigColor))]
+[JsonSerializable(typeof(PlugsUiConfigPowerColor))]
+[JsonSerializable(typeof(PlugsUiConfigNightMode))]
+[JsonSerializable(typeof(PlugsUiConfigControls))]
+[JsonSerializable(typeof(PlugsUiConfigSwitchControl))]
+[JsonSerializable(typeof(PlugsUiConfigUpdate))]
+[JsonSerializable(typeof(PlugsUiConfigLedsUpdate))]
+[JsonSerializable(typeof(PlugsUiConfigColorsUpdate))]
+[JsonSerializable(typeof(PlugsUiConfigSwitchColorsUpdate))]
+[JsonSerializable(typeof(PlugsUiConfigColorUpdate))]
+[JsonSerializable(typeof(PlugsUiConfigPowerColorUpdate))]
+[JsonSerializable(typeof(PlugsUiConfigNightModeUpdate))]
+[JsonSerializable(typeof(PlugsUiConfigControlsUpdate))]
+[JsonSerializable(typeof(PlugsUiConfigSwitchControlUpdate))]
+[JsonSerializable(typeof(PlugsUiSetConfigParameters))]
 internal partial class ShellyRpcJsonSerializerContext : JsonSerializerContext;

@@ -1,0 +1,41 @@
+{
+  "leds": {
+    "mode": "power",
+    "colors": {
+      "switch:0": {
+        "on": {
+          "rgb": [
+            0,
+            100,
+            0
+          ],
+          "brightness": 100
+        },
+        "off": {
+          "rgb": [
+            100,
+            0,
+            0
+          ],
+          "brightness": 100
+        }
+      },
+      "power": {
+        "brightness": 100
+      }
+    },
+    "night_mode": {
+      "enable": false,
+      "brightness": 10,
+      "active_between": [
+        "22:00",
+        "06:00"
+      ]
+    }
+  },
+  "controls": {
+    "switch:0": {
+      "in_mode": "momentary"
+    }
+  }
+}

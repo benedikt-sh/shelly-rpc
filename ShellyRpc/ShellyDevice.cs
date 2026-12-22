@@ -2,6 +2,7 @@ using ShellyRpc.Components.Ble;
 using ShellyRpc.Components.Cloud;
 using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
+using ShellyRpc.Components.PlugsUi;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
@@ -30,4 +31,6 @@ internal sealed class ShellyDevice(RpcHttpClient httpClient)
 	public IBleClient Ble { get; } = new BleClient(httpClient);
 
 	public IMatterClient Matter { get; } = new MatterClient(httpClient);
+
+	public IPlugsUiClient PlugsUi { get; } = new PlugsUiClient(httpClient);
 }
