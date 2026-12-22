@@ -29,4 +29,33 @@ public class RequestTimeoutTests
 
 		Assert.IsNotType<TimeoutException>(exception.InnerException);
 	}
+
+	[Theory]
+	[InlineData(0)]
+	[InlineData(-1)]
+	public void Create_Throws_WhenRequestTimeoutIsNotPositive(int seconds)
+	{
+		using var factory = new ShellyClientFactory();
+
+		Assert.Throws<ArgumentOutOfRangeException>(() =>
+			factory.Create(CreateConfiguration(TimeSpan.FromSeconds(seconds)))
+		);
+	}
+
+	[Fact]
+	public void Create_AcceptsInfiniteRequestTimeout()
+	{
+		using var factory = new ShellyClientFactory();
+
+		Assert.NotNull(factory.Create(CreateConfiguration(Timeout.InfiniteTimeSpan)));
+	}
+
+	private static ShellyDeviceConfiguration CreateConfiguration(TimeSpan requestTimeout)
+	{
+		return new ShellyDeviceConfiguration
+		{
+			BaseUrl        = "http://192.168.1.10",
+			RequestTimeout = requestTimeout,
+		};
+	}
 }

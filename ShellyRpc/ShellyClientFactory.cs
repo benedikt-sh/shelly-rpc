@@ -49,6 +49,13 @@ public sealed class ShellyClientFactory
 	{
 		var baseAddress = new Uri(deviceConfiguration.BaseUrl);
 
+		TimeSpan requestTimeout = deviceConfiguration.RequestTimeout ?? _defaultRequestTimeout;
+
+		if (requestTimeout != Timeout.InfiniteTimeSpan)
+		{
+			ArgumentOutOfRangeException.ThrowIfLessThanOrEqual(requestTimeout, TimeSpan.Zero);
+		}
+
 		if (deviceConfiguration.Password != null)
 		{
 			_credentialStore.Set(
@@ -63,9 +70,7 @@ public sealed class ShellyClientFactory
 		// RpcHttpClient applies the timeout per request, longer ones would be cut off by the default of 100 seconds.
 		httpClient.Timeout = Timeout.InfiniteTimeSpan;
 
-		return new ShellyDevice(
-			new RpcHttpClient(httpClient, deviceConfiguration.RequestTimeout ?? _defaultRequestTimeout)
-		);
+		return new ShellyDevice(new RpcHttpClient(httpClient, requestTimeout));
 	}
 
 	/// <summary>
