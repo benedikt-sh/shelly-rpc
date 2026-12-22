@@ -1,3 +1,4 @@
+using ShellyRpc.Components.Cloud;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
@@ -29,4 +30,9 @@ public interface IShellyDevice
 	///		Methods of the WiFi component, e.g. WiFi.GetStatus.
 	/// </summary>
 	IWiFiClient WiFi { get; }
+
+	/// <summary>
+	///		Methods of the Cloud component, e.g. Cloud.GetStatus.
+	/// </summary>
+	ICloudClient Cloud { get; }
 }

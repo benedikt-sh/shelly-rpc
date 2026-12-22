@@ -1,3 +1,4 @@
+using ShellyRpc.Components.Cloud;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
@@ -15,4 +16,6 @@ internal sealed class ShellyDevice(RpcHttpClient httpClient)
 	public ISysClient Sys { get; } = new SysClient(httpClient);
 
 	public IWiFiClient WiFi { get; } = new WiFiClient(httpClient);
+
+	public ICloudClient Cloud { get; } = new CloudClient(httpClient);
 }

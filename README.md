@@ -88,3 +88,6 @@ SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
 - `WiFi.SetConfig`
 - `WiFi.Scan`
 - `WiFi.ListAPClients`
+- `Cloud.GetStatus`
+- `Cloud.GetConfig`
+- `Cloud.SetConfig`

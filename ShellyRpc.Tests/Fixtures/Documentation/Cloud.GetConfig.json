@@ -1,0 +1,4 @@
+{
+  "enable": false,
+  "server": "iot.shelly.cloud:6012/jrpc"
+}
