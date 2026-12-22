@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "ssid": "ShellyPro4PM-F008D1D89064",
+      "bssid": "f0:08:d1:d8:90:65",
+      "auth": 0,
+      "channel": 11,
+      "rssi": -70
+    },
+    {
+      "ssid": "Shelly",
+      "bssid": "26:18:d6:82:2b:80",
+      "auth": 3,
+      "channel": 11,
+      "rssi": -87
+    },
+    {
+      "ssid": "Allterco Guests",
+      "bssid": "ba:fb:e4:f7:0f:7f",
+      "auth": 0,
+      "channel": 6,
+      "rssi": -59
+    }
+  ]
+}
