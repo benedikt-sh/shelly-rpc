@@ -94,3 +94,6 @@ SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
 - `MQTT.GetStatus`
 - `MQTT.GetConfig`
 - `MQTT.SetConfig`
+- `Ws.GetStatus`
+- `Ws.GetConfig`
+- `Ws.SetConfig`
