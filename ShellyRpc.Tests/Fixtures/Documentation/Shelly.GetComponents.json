@@ -1,0 +1,42 @@
+{
+  "components": [
+    {
+      "key": "ble",
+      "config": {
+        "enable": true,
+        "rpc": {
+          "enable": true
+        }
+      }
+    },
+    {
+      "key": "bthomesensor:200",
+      "config": {
+        "id": 200,
+        "addr": "7c:c6:b6:58:3a:46",
+        "name": null,
+        "obj_id": 1,
+        "idx": 0,
+        "meta": null
+      }
+    },
+    {
+      "key": "boolean:201",
+      "config": {
+        "id": 201,
+        "name": "Has Power",
+        "meta": null,
+        "persisted": false,
+        "default_value": false
+      },
+      "attrs": {
+        "owner": "service:0",
+        "access": "crw",
+        "role": "has_power"
+      }
+    }
+  ],
+  "cfg_rev": 10,
+  "offset": 0,
+  "total": 3
+}
