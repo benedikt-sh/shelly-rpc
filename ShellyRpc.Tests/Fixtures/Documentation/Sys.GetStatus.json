@@ -1,0 +1,36 @@
+{
+  "mac": "A8032AB636EC",
+  "restart_required": false,
+  "time": "16:20",
+  "unixtime": 1654694407,
+  "last_sync_ts": 1654694307,
+  "uptime": 120,
+  "ram_size": 253464,
+  "ram_free": 146012,
+  "fs_size": 458752,
+  "fs_free": 212992,
+  "cfg_rev": 10,
+  "kvs_rev": 277,
+  "schedule_rev": 0,
+  "webhook_rev": 0,
+  "btrelay_rev": 0,
+  "available_updates": {
+    "stable": {
+      "version": "0.10.2"
+    }
+  },
+  "backup": {
+    "href": "/backup.zip",
+    "created": 1758267551
+  },
+  "default_config": {
+    "exists": false,
+    "max_size": 57280
+  },
+  "provisioning": {
+    "stage": "pending",
+    "started_at": 1654694292,
+    "started_ut": 5,
+    "duration": 900
+  }
+}

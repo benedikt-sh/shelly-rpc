@@ -70,4 +70,17 @@ SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
 - `Switch.SetAll`
 - `Switch.ResetCounters`
 - `Sys.GetStatus`
+- `Sys.GetConfig`
+- `Sys.SetConfig`
+- `Sys.SetTime`
+- `Sys.StartDiscovery`
+- `Sys.StopDiscovery`
+- `Sys.CreateBackup`
+- `Sys.DownloadBackup`
+- `Sys.UploadBackup`
+- `Sys.RestoreBackup`
+- `Sys.CreateDefaultConfig`
+- `Sys.UploadDefaultConfig`
+- `Sys.ApplyDefaultConfig`
+- `Sys.ClearDefaultConfig`
 - `WiFi.GetStatus`
