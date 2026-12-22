@@ -1,5 +1,6 @@
 using System.Text.Json.Serialization;
 using ShellyRpc.Components;
+using ShellyRpc.Components.Ble;
 using ShellyRpc.Components.Cloud;
 using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.Shelly;
@@ -97,4 +98,21 @@ namespace ShellyRpc;
 [JsonSerializable(typeof(WsConfig))]
 [JsonSerializable(typeof(WsConfigUpdate))]
 [JsonSerializable(typeof(WsSetConfigParameters))]
+[JsonSerializable(typeof(BleStatus))]
+[JsonSerializable(typeof(BlePairing))]
+[JsonSerializable(typeof(BleConfig))]
+[JsonSerializable(typeof(BleConfigRpc))]
+[JsonSerializable(typeof(BleConfigUpdate))]
+[JsonSerializable(typeof(BleConfigRpcUpdate))]
+[JsonSerializable(typeof(BleCloudRelayList))]
+[JsonSerializable(typeof(BleCloudRelayInfos))]
+[JsonSerializable(typeof(BleCloudRelayInfo))]
+[JsonSerializable(typeof(BleStartPairingResult))]
+[JsonSerializable(typeof(BlePairedDevice))]
+[JsonSerializable(typeof(BleSetConfigParameters))]
+[JsonSerializable(typeof(BleStartPairingParameters))]
+[JsonSerializable(typeof(BleDeletePairedDeviceParameters))]
+[JsonSerializable(typeof(BleAdvertiseOnceParameters))]
+[JsonSerializable(typeof(BleSendBtHomeCommandParameters))]
+[JsonSerializable(typeof(BlePairedDevice[]))]
 internal partial class ShellyRpcJsonSerializerContext : JsonSerializerContext;

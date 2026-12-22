@@ -1,3 +1,4 @@
+using ShellyRpc.Components.Ble;
 using ShellyRpc.Components.Cloud;
 using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.Shelly;
@@ -47,4 +48,9 @@ public interface IShellyDevice
 	///		Methods of the Ws component, e.g. Ws.GetStatus.
 	/// </summary>
 	IWsClient Ws { get; }
+
+	/// <summary>
+	///		Methods of the BLE component, e.g. BLE.GetStatus.
+	/// </summary>
+	IBleClient Ble { get; }
 }
