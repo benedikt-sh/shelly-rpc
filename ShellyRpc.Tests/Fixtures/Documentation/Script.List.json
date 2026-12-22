@@ -1,0 +1,16 @@
+{
+  "scripts": [
+    {
+      "id": 1,
+      "name": "my_script",
+      "enable": false,
+      "running": true
+    },
+    {
+      "id": 2,
+      "name": "my_script2",
+      "enable": false,
+      "running": false
+    }
+  ]
+}
