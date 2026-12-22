@@ -1,5 +1,6 @@
 using ShellyRpc.Components.Ble;
 using ShellyRpc.Components.Cloud;
+using ShellyRpc.Components.Kvs;
 using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.PlugsUi;
@@ -71,4 +72,9 @@ public interface IShellyDevice
 	///		Methods of the Script component, e.g. Script.GetStatus.
 	/// </summary>
 	IScriptClient Script { get; }
+
+	/// <summary>
+	///		Methods of the KVS service, e.g. KVS.Get.
+	/// </summary>
+	IKvsClient Kvs { get; }
 }

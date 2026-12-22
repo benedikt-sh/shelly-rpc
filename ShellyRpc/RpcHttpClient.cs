@@ -1,5 +1,6 @@
 using System.Buffers;
 using System.Net.Http.Headers;
+using System.Text;
 using System.Text.Encodings.Web;
 using System.Text.Json;
 using System.Text.Json.Serialization.Metadata;
@@ -15,6 +16,12 @@ internal sealed class RpcHttpClient(HttpClient httpClient, TimeSpan requestTimeo
 	{
 		Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
 	};
+
+	public static string ToQueryValue<TValue>(TValue value, JsonTypeInfo<TValue> valueTypeInfo)
+	{
+		// Without the quotes of a JSON string, the device reads values like 1 or true as number or boolean.
+		return Uri.EscapeDataString(Encoding.UTF8.GetString(Serialize(value, valueTypeInfo).Span));
+	}
 
 	public Task<HttpResponseMessage> GetAsync(string route, CancellationToken cancellationToken)
 	{
@@ -49,20 +56,25 @@ internal sealed class RpcHttpClient(HttpClient httpClient, TimeSpan requestTimeo
 		CancellationToken cancellationToken
 	)
 	{
-		var body = new ArrayBufferWriter<byte>();
-
-		using (var writer = new Utf8JsonWriter(body, _writerOptions))
-		{
-			JsonSerializer.Serialize(writer, parameters, parametersTypeInfo);
-		}
-
 		return SendAsync(
 			HttpMethod.Post,
 			route,
-			new ReadOnlyMemoryContent(body.WrittenMemory),
+			new ReadOnlyMemoryContent(Serialize(parameters, parametersTypeInfo)),
 			timeout,
 			cancellationToken
 		);
+	}
+
+	private static ReadOnlyMemory<byte> Serialize<TValue>(TValue value, JsonTypeInfo<TValue> valueTypeInfo)
+	{
+		var buffer = new ArrayBufferWriter<byte>();
+
+		using (var writer = new Utf8JsonWriter(buffer, _writerOptions))
+		{
+			JsonSerializer.Serialize(writer, value, valueTypeInfo);
+		}
+
+		return buffer.WrittenMemory;
 	}
 
 	private async Task<HttpResponseMessage> SendAsync(

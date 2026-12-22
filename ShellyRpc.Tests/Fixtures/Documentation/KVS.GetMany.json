@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "key": "item1",
+      "etag": "08UD6EJ+gr/TQr/qou+aYFng==",
+      "value": "value1"
+    },
+    {
+      "key": "item2",
+      "etag": "08+jWymZ24aYJvhgIHUpLP0g==",
+      "value": "value2"
+    }
+  ],
+  "offset": 0,
+  "total": 2
+}
