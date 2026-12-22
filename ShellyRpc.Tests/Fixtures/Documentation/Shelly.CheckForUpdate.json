@@ -1,0 +1,16 @@
+{
+  "stable": {
+    "version": "1.5.0",
+    "build_id": "20241010-123456/1.5.0-gabcdef1"
+  },
+  "alt": {
+    "Mini1G4ZB": {
+      "name": "Shelly Mini 1 Gen4 Zigbee",
+      "desc": "Zigbee firmware for Mini 1 Gen4",
+      "stable": {
+        "version": "1.5.0",
+        "build_id": "20241010-123456/1.5.0-gabcdef1"
+      }
+    }
+  }
+}

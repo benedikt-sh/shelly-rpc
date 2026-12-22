@@ -62,6 +62,24 @@ SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
 ## Supported methods
 
 - `Shelly.GetDeviceInfo`
+- `Shelly.GetStatus`
+- `Shelly.GetConfig`
+- `Shelly.ListMethods`
+- `Shelly.ListTimezones`
+- `Shelly.DetectLocation`
+- `Shelly.CheckForUpdate`
+- `Shelly.Update`
+- `Shelly.FactoryReset`
+- `Shelly.ResetWiFiConfig`
+- `Shelly.Reboot`
+- `Shelly.SetAuth`
+- `Shelly.PutUserCA`
+- `Shelly.PutTLSClientCert`
+- `Shelly.PutTLSClientKey`
+- `Shelly.PutHTTPServerCert`
+- `Shelly.PutHTTPServerKey`
+- `Shelly.PutHTTPServerCABundle`
+- `Shelly.GetComponents`
 - `Switch.GetStatus`
 - `Switch.GetConfig`
 - `Switch.SetConfig`
