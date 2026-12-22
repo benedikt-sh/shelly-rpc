@@ -1,5 +1,6 @@
 using ShellyRpc.Components.Ble;
 using ShellyRpc.Components.Cloud;
+using ShellyRpc.Components.Http;
 using ShellyRpc.Components.Kvs;
 using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
@@ -45,4 +46,6 @@ internal sealed class ShellyDevice(RpcHttpClient httpClient)
 	public IScheduleClient Schedule { get; } = new ScheduleClient(httpClient);
 
 	public IWebhookClient Webhook { get; } = new WebhookClient(httpClient);
+
+	public IHttpServiceClient Http { get; } = new HttpServiceClient(httpClient);
 }

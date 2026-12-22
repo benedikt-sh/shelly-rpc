@@ -1,0 +1,11 @@
+{
+  "code": 200,
+  "message": "OK",
+  "headers": {
+    "Server": "ShellyHTTP/1.0.0",
+    "Content-Type": "application/json",
+    "Content-Length": "28",
+    "Connection": "close"
+  },
+  "body": "{\"restart_required\":false}\r\n"
+}

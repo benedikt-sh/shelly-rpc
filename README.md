@@ -145,3 +145,6 @@ SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
 - `Webhook.Update`
 - `Webhook.Delete`
 - `Webhook.DeleteAll`
+- `HTTP.GET`
+- `HTTP.POST`
+- `HTTP.Request`

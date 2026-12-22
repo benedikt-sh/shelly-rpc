@@ -1,0 +1,11 @@
+{
+  "code": 200,
+  "message": "OK",
+  "headers": {
+    "Server": "ShellyHTTP/1.0.0",
+    "Content-Type": "application/json",
+    "Content-Length": "232",
+    "Connection": "close"
+  },
+  "body": "{\"id\":\"shellydev1-f008d1e2cb4c\", \"mac\":\"F008D1E2CB4C\", \"model\":\"SNSW-devX16EU\", \"gen\":2, \"fw_id\":\"20210908-124312/0.7.0-29-g0df1661-145-rpc-http-get-improvements-2\", \"ver\":\"0.7.0\", \"app\":\"Dev1\", \"auth_en\":false,\"auth_domain\":null}\r\n"
+}
