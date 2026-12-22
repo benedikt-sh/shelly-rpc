@@ -2,7 +2,7 @@ using System.Text.Json;
 
 namespace ShellyRpc.Components.Shelly;
 
-internal sealed class ShellyClient(HttpClient httpClient)
+internal sealed class ShellyClient(RpcHttpClient httpClient)
 	: IShellyClient
 {
 	private const string GetDeviceInfoRoute = "/rpc/Shelly.GetDeviceInfo?ident={0}";

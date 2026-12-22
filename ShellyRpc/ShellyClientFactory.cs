@@ -59,9 +59,11 @@ public sealed class ShellyClientFactory
 
 		HttpClient httpClient = _createHttpClient();
 		httpClient.BaseAddress = baseAddress;
-		httpClient.Timeout     = deviceConfiguration.RequestTimeout ?? _defaultRequestTimeout;
+		httpClient.Timeout     = Timeout.InfiniteTimeSpan;
 
-		return new ShellyDevice(httpClient);
+		return new ShellyDevice(
+			new RpcHttpClient(httpClient, deviceConfiguration.RequestTimeout ?? _defaultRequestTimeout)
+		);
 	}
 
 	/// <summary>

@@ -2,7 +2,7 @@ using System.Text.Json;
 
 namespace ShellyRpc.Components.Switch;
 
-internal sealed class SwitchClient(HttpClient httpClient)
+internal sealed class SwitchClient(RpcHttpClient httpClient)
 	: ISwitchClient
 {
 	private const string GetSwitchStatusRoute = "/rpc/Switch.GetStatus?id={0}";

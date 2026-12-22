@@ -5,7 +5,7 @@ using ShellyRpc.Components.WiFi;
 
 namespace ShellyRpc;
 
-internal sealed class ShellyDevice(HttpClient httpClient)
+internal sealed class ShellyDevice(RpcHttpClient httpClient)
 	: IShellyDevice
 {
 	public IShellyClient Shelly { get; } = new ShellyClient(httpClient);
