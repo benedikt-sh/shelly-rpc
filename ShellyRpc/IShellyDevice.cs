@@ -9,6 +9,7 @@ using ShellyRpc.Components.Script;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
+using ShellyRpc.Components.Webhook;
 using ShellyRpc.Components.WiFi;
 using ShellyRpc.Components.Ws;
 
@@ -83,4 +84,9 @@ public interface IShellyDevice
 	///		Methods of the Schedule service, e.g. Schedule.List.
 	/// </summary>
 	IScheduleClient Schedule { get; }
+
+	/// <summary>
+	///		Methods of the Webhook service, e.g. Webhook.List.
+	/// </summary>
+	IWebhookClient Webhook { get; }
 }

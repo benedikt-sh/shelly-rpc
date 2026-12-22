@@ -1,0 +1,31 @@
+{
+  "types": [
+    {
+      "bthomesensor.value_change": {
+        "attrs": [
+          {
+            "name": "value",
+            "type": "number",
+            "desc": "New value in corresponding unit"
+          }
+        ]
+      }
+    },
+    {
+      "button.single_push": {}
+    },
+    {
+      "em1.current_change": {
+        "attrs": [
+          {
+            "name": "current",
+            "type": "number",
+            "desc": "New phase current in Amps"
+          }
+        ]
+      }
+    }
+  ],
+  "offset": 0,
+  "total": 35
+}

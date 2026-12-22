@@ -138,3 +138,10 @@ SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
 - `Schedule.Delete`
 - `Schedule.DeleteAll`
 - `Schedule.Eval`
+- `Webhook.ListSupported`
+- `Webhook.ListAllSupported`
+- `Webhook.List`
+- `Webhook.Create`
+- `Webhook.Update`
+- `Webhook.Delete`
+- `Webhook.DeleteAll`

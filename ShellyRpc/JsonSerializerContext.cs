@@ -11,6 +11,7 @@ using ShellyRpc.Components.Script;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
+using ShellyRpc.Components.Webhook;
 using ShellyRpc.Components.WiFi;
 using ShellyRpc.Components.Ws;
 
@@ -180,4 +181,15 @@ namespace ShellyRpc;
 [JsonSerializable(typeof(ScheduleCreateParameters))]
 [JsonSerializable(typeof(ScheduleUpdateParameters))]
 [JsonSerializable(typeof(ScheduleDeleteParameters))]
+[JsonSerializable(typeof(WebhookList))]
+[JsonSerializable(typeof(WebhookInfo))]
+[JsonSerializable(typeof(WebhookCreateResult))]
+[JsonSerializable(typeof(WebhookChangeResult))]
+[JsonSerializable(typeof(WebhookSupportedEvents))]
+[JsonSerializable(typeof(WebhookAllSupportedEvents))]
+[JsonSerializable(typeof(WebhookEvent))]
+[JsonSerializable(typeof(WebhookEventAttribute))]
+[JsonSerializable(typeof(WebhookCreateParameters))]
+[JsonSerializable(typeof(WebhookUpdateParameters))]
+[JsonSerializable(typeof(WebhookDeleteParameters))]
 internal partial class ShellyRpcJsonSerializerContext : JsonSerializerContext;

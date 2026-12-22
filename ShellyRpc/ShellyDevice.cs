@@ -9,6 +9,7 @@ using ShellyRpc.Components.Script;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
+using ShellyRpc.Components.Webhook;
 using ShellyRpc.Components.WiFi;
 using ShellyRpc.Components.Ws;
 
@@ -42,4 +43,6 @@ internal sealed class ShellyDevice(RpcHttpClient httpClient)
 	public IKvsClient Kvs { get; } = new KvsClient(httpClient);
 
 	public IScheduleClient Schedule { get; } = new ScheduleClient(httpClient);
+
+	public IWebhookClient Webhook { get; } = new WebhookClient(httpClient);
 }
