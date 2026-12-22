@@ -51,6 +51,7 @@ public sealed class ShellyClientFactory
 
 		TimeSpan requestTimeout = deviceConfiguration.RequestTimeout ?? _defaultRequestTimeout;
 
+		// InfiniteTimeSpan is -1 ms, so the check would reject it.
 		if (requestTimeout != Timeout.InfiniteTimeSpan)
 		{
 			ArgumentOutOfRangeException.ThrowIfLessThanOrEqual(requestTimeout, TimeSpan.Zero);
