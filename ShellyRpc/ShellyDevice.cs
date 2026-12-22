@@ -4,6 +4,7 @@ using ShellyRpc.Components.Kvs;
 using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.PlugsUi;
+using ShellyRpc.Components.Schedule;
 using ShellyRpc.Components.Script;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
@@ -39,4 +40,6 @@ internal sealed class ShellyDevice(RpcHttpClient httpClient)
 	public IScriptClient Script { get; } = new ScriptClient(httpClient);
 
 	public IKvsClient Kvs { get; } = new KvsClient(httpClient);
+
+	public IScheduleClient Schedule { get; } = new ScheduleClient(httpClient);
 }

@@ -132,3 +132,9 @@ SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
 - `KVS.List`
 - `KVS.Set`
 - `KVS.Delete`
+- `Schedule.List`
+- `Schedule.Create`
+- `Schedule.Update`
+- `Schedule.Delete`
+- `Schedule.DeleteAll`
+- `Schedule.Eval`

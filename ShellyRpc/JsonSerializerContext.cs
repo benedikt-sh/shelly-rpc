@@ -6,6 +6,7 @@ using ShellyRpc.Components.Kvs;
 using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.PlugsUi;
+using ShellyRpc.Components.Schedule;
 using ShellyRpc.Components.Script;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
@@ -170,4 +171,13 @@ namespace ShellyRpc;
 [JsonSerializable(typeof(KvsDeleteResult))]
 [JsonSerializable(typeof(KvsSetParameters))]
 [JsonSerializable(typeof(KvsDeleteParameters))]
+[JsonSerializable(typeof(ScheduleList))]
+[JsonSerializable(typeof(ScheduleJob))]
+[JsonSerializable(typeof(ScheduleCall))]
+[JsonSerializable(typeof(ScheduleCreateResult))]
+[JsonSerializable(typeof(ScheduleChangeResult))]
+[JsonSerializable(typeof(ScheduleEvalResult))]
+[JsonSerializable(typeof(ScheduleCreateParameters))]
+[JsonSerializable(typeof(ScheduleUpdateParameters))]
+[JsonSerializable(typeof(ScheduleDeleteParameters))]
 internal partial class ShellyRpcJsonSerializerContext : JsonSerializerContext;

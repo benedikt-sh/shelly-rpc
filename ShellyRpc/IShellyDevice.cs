@@ -4,6 +4,7 @@ using ShellyRpc.Components.Kvs;
 using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.PlugsUi;
+using ShellyRpc.Components.Schedule;
 using ShellyRpc.Components.Script;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
@@ -77,4 +78,9 @@ public interface IShellyDevice
 	///		Methods of the KVS service, e.g. KVS.Get.
 	/// </summary>
 	IKvsClient Kvs { get; }
+
+	/// <summary>
+	///		Methods of the Schedule service, e.g. Schedule.List.
+	/// </summary>
+	IScheduleClient Schedule { get; }
 }
