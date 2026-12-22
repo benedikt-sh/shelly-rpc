@@ -1,0 +1,25 @@
+{
+  "types": {
+    "input.toggle_on": {},
+    "input.toggle_off": {},
+    "input.button_push": {},
+    "input.button_longpush": {},
+    "input.button_doublepush": {},
+    "switch.off": {},
+    "switch.on": {},
+    "temperature.change": {
+      "attrs": [
+        {
+          "name": "tC",
+          "type": "number",
+          "desc": "New temperature in Celsius"
+        },
+        {
+          "name": "tF",
+          "type": "number",
+          "desc": "New temperature in Fahrenheit"
+        }
+      ]
+    }
+  }
+}

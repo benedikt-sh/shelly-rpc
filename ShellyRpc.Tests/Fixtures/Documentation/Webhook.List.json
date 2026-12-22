@@ -1,0 +1,29 @@
+{
+  "hooks": [
+    {
+      "id": 1,
+      "cid": 0,
+      "enable": false,
+      "event": "input.toggle_off",
+      "name": "When input is OFF",
+      "urls": [
+        "http://10.33.55.167/rpc/Switch.Set?id=2&on=false"
+      ],
+      "condition": null,
+      "repeat_period": 0
+    },
+    {
+      "id": 2,
+      "cid": 0,
+      "enable": true,
+      "event": "input.toggle_on",
+      "name": "null",
+      "urls": [
+        "http://10.33.55.131/rpc/Switch.Toggle?id=0"
+      ],
+      "condition": null,
+      "repeat_period": 0
+    }
+  ],
+  "rev": 1
+}
