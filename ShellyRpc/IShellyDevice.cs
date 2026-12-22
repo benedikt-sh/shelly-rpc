@@ -1,4 +1,5 @@
 using ShellyRpc.Components.Cloud;
+using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
@@ -35,4 +36,9 @@ public interface IShellyDevice
 	///		Methods of the Cloud component, e.g. Cloud.GetStatus.
 	/// </summary>
 	ICloudClient Cloud { get; }
+
+	/// <summary>
+	///		Methods of the MQTT component, e.g. MQTT.GetStatus.
+	/// </summary>
+	IMqttClient Mqtt { get; }
 }

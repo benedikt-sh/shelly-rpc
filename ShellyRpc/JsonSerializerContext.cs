@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
 using ShellyRpc.Components;
 using ShellyRpc.Components.Cloud;
+using ShellyRpc.Components.Mqtt;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
@@ -87,4 +88,8 @@ namespace ShellyRpc;
 [JsonSerializable(typeof(CloudConfig))]
 [JsonSerializable(typeof(CloudConfigUpdate))]
 [JsonSerializable(typeof(CloudSetConfigParameters))]
+[JsonSerializable(typeof(MqttStatus))]
+[JsonSerializable(typeof(MqttConfig))]
+[JsonSerializable(typeof(MqttConfigUpdate))]
+[JsonSerializable(typeof(MqttSetConfigParameters))]
 internal partial class ShellyRpcJsonSerializerContext : JsonSerializerContext;
