@@ -143,6 +143,33 @@ public class SysStatus
 	public int? ResetReason { get; set; }
 
 	/// <summary>
+	///		State of the configuration backup. Only reported by devices that support backups. Available since
+	///		firmware 2.2.0.
+	/// </summary>
+	[JsonPropertyName("backup")]
+	public SysBackup? Backup { get; set; }
+
+	/// <summary>
+	///		State of the default configuration. Only reported by devices that support a default configuration.
+	///		Available since firmware 2.2.0.
+	/// </summary>
+	[JsonPropertyName("default_config")]
+	public SysDefaultConfig? DefaultConfig { get; set; }
+
+	/// <summary>
+	///		State of the provisioning. Only reported while the device is provisioned. Available since firmware 2.0.0.
+	/// </summary>
+	[JsonPropertyName("provisioning")]
+	public SysProvisioning? Provisioning { get; set; }
+
+	/// <summary>
+	///		State of the scan for other Shelly devices. Only reported while a scan is running. Available since
+	///		firmware 2.2.0.
+	/// </summary>
+	[JsonPropertyName("discovery")]
+	public SysDiscovery? Discovery { get; set; }
+
+	/// <summary>
 	///		Offset of the local time to UTC in seconds.
 	/// </summary>
 	[JsonPropertyName("utc_offset")]

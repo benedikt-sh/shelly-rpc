@@ -1,0 +1,10 @@
+{
+  "manifest": {
+    "created_at": 1758267551,
+    "fw_ver": "1.9.99",
+    "model": "SNSN-10138",
+    "app_name": "Pro4PM",
+    "device_name": "Living Room Lights",
+    "encrypt": true
+  }
+}

@@ -49,6 +49,20 @@ public class SysStatusTests
 		Assert.Null(status.WakeupReason);
 	}
 
+	[Fact]
+	public void Deserialize_ReadsStateOfBackupAndProvisioning()
+	{
+		SysStatus status = Load(Fixture.Documentation);
+
+		Assert.Equal("/backup.zip", status.Backup?.Href);
+		Assert.Equal(1758267551, status.Backup?.Created);
+		Assert.False(status.DefaultConfig?.Exists);
+		Assert.Equal(57280, status.DefaultConfig?.MaxSize);
+		Assert.Equal("pending", status.Provisioning?.Stage);
+		Assert.Equal(900, status.Provisioning?.Duration);
+		Assert.Null(status.Discovery);
+	}
+
 	private static SysStatus Load(string device)
 	{
 		return Fixture.Deserialize(device, "Sys.GetStatus", ShellyRpcJsonSerializerContext.Default.SysStatus);

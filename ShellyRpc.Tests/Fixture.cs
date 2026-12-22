@@ -14,6 +14,11 @@ internal static class Fixture
 	/// </summary>
 	public const string Documentation = "Documentation";
 
+	public static bool Exists(string device, string method)
+	{
+		return File.Exists(GetPath(device, method));
+	}
+
 	public static string Read(string device, string method)
 	{
 		return File.ReadAllText(GetPath(device, method));

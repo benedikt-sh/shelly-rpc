@@ -1,0 +1,37 @@
+{
+  "device": {
+    "name": null,
+    "mac": "A8032AB636EC",
+    "fw_id": "20220527-091739/0.10.2-beta4-gecc3a61",
+    "eco_mode": false,
+    "profile": "cover",
+    "discoverable": false,
+    "tls_check_cert_validity_time": true,
+    "enhanced_security": false
+  },
+  "location": {
+    "tz": "Europe/Sofia",
+    "lat": 42.6534,
+    "lon": 23.31119
+  },
+  "debug": {
+    "mqtt": {
+      "enable": false
+    },
+    "websocket": {
+      "enable": false
+    },
+    "udp": {
+      "addr": null
+    }
+  },
+  "ui_data": {},
+  "rpc_udp": {
+    "dst_addr": null,
+    "listen_port": null
+  },
+  "sntp": {
+    "server": "time.google.com"
+  },
+  "cfg_rev": 10
+}
