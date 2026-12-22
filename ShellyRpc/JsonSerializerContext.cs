@@ -1,5 +1,6 @@
 using System.Text.Json.Serialization;
 using ShellyRpc.Components;
+using ShellyRpc.Components.Cloud;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
@@ -82,4 +83,8 @@ namespace ShellyRpc;
 [JsonSerializable(typeof(WiFiAccessPointClients))]
 [JsonSerializable(typeof(WiFiAccessPointClient))]
 [JsonSerializable(typeof(WiFiSetConfigParameters))]
+[JsonSerializable(typeof(CloudStatus))]
+[JsonSerializable(typeof(CloudConfig))]
+[JsonSerializable(typeof(CloudConfigUpdate))]
+[JsonSerializable(typeof(CloudSetConfigParameters))]
 internal partial class ShellyRpcJsonSerializerContext : JsonSerializerContext;
