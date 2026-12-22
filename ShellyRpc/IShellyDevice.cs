@@ -2,6 +2,7 @@ using ShellyRpc.Components.Ble;
 using ShellyRpc.Components.Cloud;
 using ShellyRpc.Components.Matter;
 using ShellyRpc.Components.Mqtt;
+using ShellyRpc.Components.PlugsUi;
 using ShellyRpc.Components.Shelly;
 using ShellyRpc.Components.Switch;
 using ShellyRpc.Components.Sys;
@@ -59,4 +60,9 @@ public interface IShellyDevice
 	///		Methods of the Matter component, e.g. Matter.GetStatus.
 	/// </summary>
 	IMatterClient Matter { get; }
+
+	/// <summary>
+	///		Methods of the PLUGS_UI component, e.g. PLUGS_UI.GetStatus.
+	/// </summary>
+	IPlugsUiClient PlugsUi { get; }
 }

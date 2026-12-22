@@ -113,3 +113,6 @@ SetConfigResult result = await plug.Switch.SetSwitchConfigAsync(
 - `Matter.SetConfig`
 - `Matter.GetSetupCode`
 - `Matter.FactoryReset`
+- `PLUGS_UI.GetStatus`
+- `PLUGS_UI.GetConfig`
+- `PLUGS_UI.SetConfig`
